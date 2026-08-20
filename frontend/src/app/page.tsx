@@ -2,6 +2,9 @@ import { Sidebar } from "@/components/layout/Sidebar";
 import { Topbar } from "@/components/layout/Topbar";
 import { KpiCards } from "@/components/dashboard/KpiCards";
 import { DashboardSections } from "@/components/dashboard/DashboardSections";
+import { SprintBoard } from "@/components/dashboard/SprintBoard";
+import { TeamWorkload } from "@/components/dashboard/TeamWorkload";
+import { AIAssistant } from "@/components/dashboard/AIAssistant";
 
 export default function Home() {
   return (
@@ -15,6 +18,16 @@ export default function Home() {
           <KpiCards />
 
           <DashboardSections />
+
+          <SprintBoard />
+
+          <div className="grid gap-6 xl:grid-cols-3">
+            <div className="xl:col-span-2">
+              <TeamWorkload />
+            </div>
+
+            <AIAssistant />
+          </div>
         </main>
       </div>
     </div>
